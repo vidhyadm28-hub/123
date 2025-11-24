@@ -1,0 +1,54 @@
+{
+    int n,sum=0;
+    printf("Enter the size of array:");
+    scanf("%d",&n);
+    int arr1[n];
+    for(int i=0;i<=n-1;i++)
+    {
+        scanf("%d",&arr1[i]);
+        if(arr1[i]%2 == 0)
+        sum=sum+arr1[i];
+    }
+    printf("Sum of  even array elements are:%d",sum);
+}
+#include<stdio.h>
+int main()
+{
+    int n,e_sum=0,o_sum=0;
+    printf("Enter the size of array:");
+    scanf("%d",&n);
+    int arr1[n];
+    for(int i=0;i<=n-1;i++)
+    {
+        scanf("%d",&arr1[i]);
+        if(arr1[i]%2 == 0)
+        e_sum=e_sum+arr1[i];
+        else
+        o_sum=o_sum+arr1[i];
+    }
+    printf("Sum of even  array elements are:%d\n",e_sum);
+    printf("Sum of odd array elements are:%d",o_sum);
+}
+#include<stdio.h>
+int main()
+{
+    int n,key;
+    printf("Enter the size of array:");
+    scanf("%d",&n);
+    printf("Enter the key:");
+    scanf("%d",&key);
+    int arr1[n];
+    for(int i=0;i<=n-1;i++)
+    {
+        scanf("%d",&arr1[i]);
+        if(key == arr1[i])
+        {
+            printf("Key is Found\n");
+            break;
+        
+            printf("Key is not Found");
+        }
+        
+    }
+
+}
